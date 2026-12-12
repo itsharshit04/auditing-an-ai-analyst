@@ -1,0 +1,6 @@
+id,question,company,fiscal_year,type,gold_answer,unit,page,scope,notes
+Q001,What was the consolidated revenue from operations in FY25?,Infosys,FY25,numeric,162990,₹ crore,142,consolidated,illustrative values only
+Q002,What was the standalone PAT in FY25?,TCS,FY25,numeric,48000,₹ crore,130,standalone,illustrative values only
+Q003,What was the debt-to-equity ratio at 31 March 2025?,Reliance,FY25,ratio,0.35,ratio,188,consolidated,illustrative values only
+Q004,By what percentage did consolidated revenue grow from FY24 to FY25?,Infosys,FY25,comparison,6.07,%,142,consolidated,illustrative values only
+Q005,What are the main risks the company lists?,TCS,FY25,text,Talent attrition,,60,consolidated,illustrative values only

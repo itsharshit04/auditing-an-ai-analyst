@@ -35,26 +35,35 @@ Question
 
 The embedding model (`BAAI/bge-small-en-v1.5`) and the LLM (`Qwen/Qwen2.5-1.5B-Instruct`) are ready-made open-source models that are downloaded. You do not train them. What you build is the pipeline around them.
 
+## Start here
+
+Open [week1/README.md](week1/README.md). It lists every Week 1 step in order, with the file to open for each.
+
 ## Repository layout
 
 ```txt
-ai-analyst-wids/
+auditing-an-ai-analyst/
 ├── README.md
 ├── requirements.txt
 ├── reports/                      put your annual report PDFs here (not committed)
 ├── data/
-│   └── questions_template.csv    columns for your gold-standard question set
+│   ├── questions_template.csv    columns for your gold-standard question set
+│   └── sample_questions.csv      five illustrative rows
 ├── src/
 │   ├── config.py                 paths and model names in one place
 │   ├── parse_report.py           PDF -> report_pages.json
-│   ├── chunking.py               pages -> chunks.json
-│   ├── embed_index.py            chunks -> embeddings + FAISS index
-│   ├── retrieve.py               question -> top-k chunks
-│   ├── answer.py                 question -> LLM answer with citation
-│   ├── run_baseline.py           run every gold question, save results
-│   └── evaluate.py               the accuracy scorecard
-├── week1/assignment1_report_detective/   starter code and the 19-test checker
-├── week2/   week3/   week4/              notes for each week
+│   ├── chunking.py               pages -> chunks.json                 (Week 2)
+│   ├── embed_index.py            chunks -> embeddings + FAISS index   (Week 2)
+│   ├── retrieve.py               question -> top-k chunks             (Week 2)
+│   ├── answer.py                 question -> LLM answer with citation (Week 2)
+│   ├── run_baseline.py           run every gold question, save results (Week 2)
+│   └── evaluate.py               the accuracy scorecard                (Week 2)
+├── week1/
+│   ├── README.md                 start here: the Week 1 steps in order
+│   ├── notes/                    the Week 1 teaching notes (finance terms, traps, gold set...)
+│   ├── code/                     numbered runnable files, 01 to 05
+│   └── assignment1_report_detective/   Parts A, B, C, starter code and the 19-test checker
+├── week2/   week3/   week4/              added week by week
 └── results/                      baseline_results.csv and scorecards go here
 ```
 
