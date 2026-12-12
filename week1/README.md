@@ -12,14 +12,13 @@ Finance basics, the eight traps that fool LLMs, Python and pandas, your first PD
 | 2 | Learn the finance words and formulas | [notes/01_finance_terms.md](notes/01_finance_terms.md) |
 | 3 | See how an annual report is laid out, do the scavenger hunt | [notes/02_report_anatomy.md](notes/02_report_anatomy.md) |
 | 4 | Read the eight traps. This is the most important page of the week. | [notes/03_traps.md](notes/03_traps.md) |
-| 5 | Run the Python basics and read the output | [code/01_python_basics.py](code/01_python_basics.py) |
-| 6 | Download a report into `reports/` (links in [reports/README.md](../reports/README.md)) and look at page 1 | [code/02_pdf_first_look.py](code/02_pdf_first_look.py) |
-| 7 | Look at a financial table on one page | [code/03_pdf_table_look.py](code/03_pdf_table_look.py) |
-| 8 | Save every page with its PDF page number | [code/04_save_pages.py](code/04_save_pages.py) |
-| 9 | Practise pandas and the question-set quality checks | [code/05_pandas_basics.py](code/05_pandas_basics.py) |
-| 10 | Write your 20 gold questions | [notes/04_gold_question_set.md](notes/04_gold_question_set.md) and [../data/questions_template.csv](../data/questions_template.csv) |
-| 11 | Do Assignment 1 (Part A, Part B, optional Part C) | [assignment1_report_detective/](assignment1_report_detective/) |
-| 12 | Finish the mini tasks | [notes/05_mini_tasks.md](notes/05_mini_tasks.md) |
+| 5 | Learn the Python basics, then run them and read the output | [notes/06_python_basics.md](notes/06_python_basics.md) and [code/01_python_basics.py](code/01_python_basics.py) |
+| 6 | Your first program: install, download a report into `reports/` (links in [reports/README.md](../reports/README.md)), look at page 1, a table, then save every page | [notes/07_first_program.md](notes/07_first_program.md) and [code/02_pdf_first_look.py](code/02_pdf_first_look.py), [03_pdf_table_look.py](code/03_pdf_table_look.py), [04_save_pages.py](code/04_save_pages.py) |
+| 7 | Learn pandas and the question-set quality checks | [notes/08_pandas_intro.md](notes/08_pandas_intro.md) and [code/05_pandas_basics.py](code/05_pandas_basics.py) |
+| 8 | Write your 20 gold questions | [notes/04_gold_question_set.md](notes/04_gold_question_set.md) and [../data/questions_template.csv](../data/questions_template.csv) |
+| 9 | Do Assignment 1 (Part A, Part B, optional Part C) | [assignment1_report_detective/](assignment1_report_detective/) |
+| 10 | Finish the mini tasks | [notes/05_mini_tasks.md](notes/05_mini_tasks.md) |
+| 11 | Keep these links handy | [notes/09_resources.md](notes/09_resources.md) |
 
 ## How to run the code
 

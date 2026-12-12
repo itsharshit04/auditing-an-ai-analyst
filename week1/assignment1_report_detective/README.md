@@ -59,6 +59,96 @@ python -c "exec(open('starter.py').read()); exec(open('checker.py').read())"
 
 **Ground rules:** you may use the Python docs, [regex101.com](https://regex101.com) and web search. Don't paste in a ready-made solution. The point is to practise, and the checker tells you honestly whether yours works.
 
+### Cell 1: starter code
+
+```py
+import re
+from datetime import date
+
+# ---------- Part B: fill in the 7 functions below, then run the checker cell ----------
+
+def parse_indian_number(s):
+    """'1,24,560' -> 124560.0 | '(1,200)' -> -1200.0 | '₹ 2,41,500' -> 241500.0 | '-' or '—' -> 0.0"""
+    # TODO
+    raise NotImplementedError
+
+def to_crore(value, unit):
+    """Convert to ₹ crore. unit is one of: 'lakh', 'crore', 'million', 'billion', 'lakh crore'.
+    1 crore = 100 lakh = 10 million. Return a float."""
+    # TODO
+    raise NotImplementedError
+
+def yoy_growth(this_year, last_year):
+    """Percentage growth, rounded to 2 decimals. Return None if last_year is 0."""
+    # TODO
+    raise NotImplementedError
+
+def net_margin(pat, revenue):
+    """PAT / Revenue * 100, rounded to 2 decimals."""
+    # TODO
+    raise NotImplementedError
+
+def debt_to_equity(borrowings, equity):
+    """Borrowings / Equity, rounded to 2 decimals."""
+    # TODO
+    raise NotImplementedError
+
+def fiscal_year(d):
+    """Take a datetime.date and return the Indian fiscal year label.
+    date(2025, 3, 31) -> 'FY25'   date(2025, 4, 1) -> 'FY26'   (FY runs 1 April to 31 March)"""
+    # TODO
+    raise NotImplementedError
+
+def read_row(line):
+    """A flattened table row looks like: 'Revenue from operations 2,40,000 2,18,000'.
+    Return (label, current_year, previous_year) where the two numbers are the LAST two numbers in the line.
+    Numbers can be negative, written as (1,200).  Example:
+    'Other income 1,500 (200)' -> ('Other income', 1500.0, -200.0)"""
+    # TODO
+    raise NotImplementedError
+```
+
+### Cell 2: checker code (do not edit)
+
+```py
+# ---------- Checker cell: paste this AFTER your functions. Do not edit. ----------
+def _t(name, fn, expected, *args):
+    try:
+        got = fn(*args)
+        ok = (abs(got - expected) < 1e-6) if isinstance(expected, float) and isinstance(got, (int, float)) else got == expected
+    except Exception as e:
+        got, ok = f"{type(e).__name__}: {e}", False
+    print(("✅" if ok else "❌"), f"{name}{args}", "" if ok else f"-> got {got!r}, expected {expected!r}")
+    return ok
+
+def check():
+    results = [
+        _t("parse_indian_number", parse_indian_number, 124560.0, "1,24,560"),
+        _t("parse_indian_number", parse_indian_number, -1200.0, "(1,200)"),
+        _t("parse_indian_number", parse_indian_number, 241500.0, "₹ 2,41,500"),
+        _t("parse_indian_number", parse_indian_number, 0.0, "—"),
+        _t("to_crore", to_crore, 25.0, 2500, "lakh"),
+        _t("to_crore", to_crore, 100.0, 1000, "million"),
+        _t("to_crore", to_crore, 500000.0, 5, "lakh crore"),
+        _t("to_crore", to_crore, 7.5, 7.5, "crore"),
+        _t("yoy_growth", yoy_growth, 12.0, 112, 100),
+        _t("yoy_growth", yoy_growth, -9.09, 100, 110),
+        _t("yoy_growth", yoy_growth, None, 50, 0),
+        _t("net_margin", net_margin, 15.0, 15, 100),
+        _t("debt_to_equity", debt_to_equity, 0.5, 50, 100),
+        _t("fiscal_year", fiscal_year, "FY25", date(2025, 3, 31)),
+        _t("fiscal_year", fiscal_year, "FY26", date(2025, 4, 1)),
+        _t("fiscal_year", fiscal_year, "FY24", date(2023, 12, 15)),
+        _t("read_row", read_row, ("Revenue from operations", 240000.0, 218000.0), "Revenue from operations 2,40,000 2,18,000"),
+        _t("read_row", read_row, ("Other income", 1500.0, -200.0), "Other income 1,500 (200)"),
+        _t("read_row", read_row, ("Note 12 Finance costs", 3420.0, 3150.0), "Note 12 Finance costs 3,420 3,150"),
+    ]
+    score = sum(results)
+    print(f"\nScore: {score}/{len(results)}", "🎉 All passed!" if score == len(results) else "— fix the ❌ ones and run check() again")
+
+check()
+```
+
 ### Stuck? Open one hint at a time
 
 <details><summary>Hint: <code>parse_indian_number</code></summary>
