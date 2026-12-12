@@ -1,0 +1,3 @@
+id,question,company,fiscal_year,type,gold_answer,unit,page,scope,notes
+Q001,What was the consolidated revenue from operations in FY25?,(company),FY25,numeric,(from the PDF),₹ crore,(PDF page),consolidated,"PDF page; check the table header for the unit"
+Q002,By what percentage did consolidated revenue from operations grow from FY24 to FY25?,(company),FY25,comparison,(you compute),%,(PDF page),consolidated,needs 2 numbers

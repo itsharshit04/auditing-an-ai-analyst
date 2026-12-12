@@ -1,0 +1,8 @@
+pdfplumber
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+transformers
+accelerate
+torch
