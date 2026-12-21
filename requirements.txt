@@ -6,3 +6,4 @@ faiss-cpu
 transformers
 accelerate
 torch
+rank-bm25   # optional, Week 2 BM25 preview
