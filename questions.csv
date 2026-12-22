@@ -1,4 +1,4 @@
-id,question,company,fiscal_year,type,gold_answer,unit,page,scope,excel
+id,question,company,fiscal_year,type,gold_answer,unit,page,scope,notes.
 Q001,"What was the consolidated revenue from operations in FY25, in INR crore?",Infosys,FY25,numeric,162990,INR crore,33,consolidated,
 Q002,By what percentage did consolidated revenue from operations grow from FY25 to FY26?,Reliance,FY26,comparison,9.748,%,101,consolidated,
 Q003,"What was the consolidated revenue from operations in FY25, in INR crore?",Reliance,FY25,numeric,980136,INR crore,101,consolidated,
