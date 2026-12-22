@@ -8,7 +8,7 @@ We are **not** uploading a PDF to ChatGPT and checking whether it answers correc
 
 > **Build → Test → Find the failures → Improve**
 
-> **Status:** Week 1 is available now. Weeks 2 to 4 are added week by week as the course goes on. Files mentioned below that are not in the repo yet (chunking, embeddings, retrieval, answering and evaluation) arrive in Week 2.
+> **Status:** Weeks 1 and 2 are available. Weeks 3 and 4 are added week by week as the course goes on. If you forked this repo earlier, click **Sync fork** on your fork's GitHub page to get the new week.
 
 ## The 4-week plan
 
@@ -37,7 +37,14 @@ The embedding model (`BAAI/bge-small-en-v1.5`) and the LLM (`Qwen/Qwen2.5-1.5B-I
 
 ## Start here
 
-Open [week1/README.md](week1/README.md). It lists every Week 1 step in order, with the file to open for each.
+| Week | Open this | Status |
+| --- | --- | --- |
+| 1 | [week1/README.md](week1/README.md) | Available |
+| 2 | [week2/README.md](week2/README.md) | Available. Ends with the midterm. |
+| 3 | `week3/` | Coming |
+| 4 | `week4/` | Coming |
+
+Each week's README lists every step in order, with the file to open for each.
 
 ## Repository layout
 
@@ -63,7 +70,11 @@ auditing-an-ai-analyst/
 │   ├── notes/                    the Week 1 teaching notes (finance terms, traps, gold set...)
 │   ├── code/                     numbered runnable files, 01 to 05
 │   └── assignment1_report_detective/   Parts A, B, C, starter code and the 19-test checker
-├── week2/   week3/   week4/              added week by week
+├── week2/
+│   ├── README.md                 start here: the Week 2 steps in order and the midterm
+│   ├── notes/                    teaching notes 00 to 13 (RAG, chunking, embeddings, FAISS, LLM, scoring, midterm)
+│   └── code/                     small runnable files: NumPy, toy embeddings, BM25 preview
+├── week3/   week4/                      added week by week
 └── results/                      baseline_results.csv and scorecards go here
 ```
 
