@@ -124,3 +124,4 @@ Your midterm is the **measured accuracy of the analyst you built**: a one-page s
 Course material by the project mentor, WiDS 6.0, UGAC, IIT Bombay.
 
 AI assistance: I used an AI assistant (Muse) for guidance and code help during Week 1. All gold answers in questions.csv were written by me directly from the annual reports.
+Week 2: baseline RAG built and measured (see midterm_scorecard.md). AI assistance: I used an AI assistant (Muse) for guidance and code help during Week 2. All gold answers were written by me directly from the annual reports, and all results were produced by running the pipeline myself on Colab.
